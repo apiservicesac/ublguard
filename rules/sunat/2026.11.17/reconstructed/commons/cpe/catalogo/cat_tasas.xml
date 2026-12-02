@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reconstructed by ublguard: SUNAT does not publish this catalog.
+  Each entry is the IGV plus IPM rate, in percent, in force between two issue dates (yyyymmdd, both included).
+  010101: general rate. 010108: reduced rate of small restaurants, hotels and tourist lodgings.
+  Sources: Ley 31556, Ley 32219 (reduced IGV 8% in 2025 and 2026, 12% in 2027) and Ley 32387 (IPM from 2% to 2.5% in 2026 and 3% in 2027).
+  Status: pending verification against the texts published in El Peruano.
+-->
+<l>
+<c id="010101" desde="19000101" hasta="99991231">18</c>
+<c id="010108" desde="20220901" hasta="20251231">10</c>
+<c id="010108" desde="20260101" hasta="20261231">10.5</c>
+<c id="010108" desde="20270101" hasta="20271231">15</c>
+<c id="010108" desde="20280101" hasta="99991231">18</c>
+</l>

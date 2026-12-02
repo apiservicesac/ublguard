@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reconstructed by ublguard: SUNAT does not publish this file.
+  Each entry is the date (yyyymmdd) from which a group of rules applies. The rules compare it with the day of
+  the validation, so any past date gives today's behaviour. factoring comes from SFS 2.6; the rest are only
+  known to be past.
+-->
+<l>
+<d id="factoring" valor="20210401"/>
+<d id="mige2" valor="20220101"/>
+<d id="codprodlc" valor="20220101"/>
+<d id="lctasa5" valor="20220101"/>
+</l>
