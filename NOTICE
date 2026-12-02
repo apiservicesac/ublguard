@@ -1,0 +1,18 @@
+ublguard
+Copyright 2026 API SERVICE S.A.C.
+
+ublguard is licensed under the Apache License 2.0 (see LICENSE).
+
+Rule packs
+- The files under rules/sunat/<version>/commons are SUNAT's (Superintendencia Nacional de Aduanas y de
+  Administración Tributaria, Peru), as SUNAT publishes them on its portal and in its free billing
+  software SFS, without changes. They are included so the rules run offline; SUNAT remains their author.
+- The files under rules/sunat/<version>/reconstructed are written by ublguard to stand for pieces SUNAT
+  runs but does not publish. Each says where its content comes from.
+- ublguard is not affiliated with, endorsed by or supported by SUNAT.
+
+Third-party code
+- vendor/sxd-xpath is sxd-xpath 0.4.2 by Jake Goulding (MIT or Apache-2.0), with the changes listed in
+  vendor/sxd-xpath/UBLGUARD-CHANGES.md.
+- The binaries link sxd-document, fancy-regex, chrono, serde, toml, thiserror, clap and serde_json,
+  each under the MIT or the Apache-2.0 license.
