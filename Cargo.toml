@@ -25,3 +25,5 @@ expect_used = "deny"
 panic = "deny"
 module_name_repetitions = "allow"
 
+[patch.crates-io]
+sxd-xpath = { path = "vendor/sxd-xpath" }
