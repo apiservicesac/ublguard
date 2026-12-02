@@ -1,0 +1,22 @@
+[package]
+name = "ublguard"
+description = "Validates UBL electronic invoices offline against the official rules of each tax authority"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono = "0.4.45"
+fancy-regex = "0.20.2"
+serde = { version = "1.0.229", features = ["derive"] }
+sxd-document = "0.3.2"
+sxd-xpath = "0.4.2"
+thiserror = "2.0.21"
+toml = "1.2.3"
+
