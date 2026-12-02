@@ -1,0 +1,32 @@
+name: ublguard and SUNAT disagree
+description: A document ublguard judges differently from SUNAT.
+labels: [rules]
+body:
+  - type: textarea
+    id: document
+    attributes:
+      label: Document
+      description: Attach the XML with every personal or company detail replaced, or paste the part that matters.
+    validations:
+      required: true
+  - type: textarea
+    id: sunat
+    attributes:
+      label: What SUNAT answered
+      description: The codes and messages of the CDR or the rejection.
+    validations:
+      required: true
+  - type: textarea
+    id: ublguard
+    attributes:
+      label: What ublguard answered
+      description: The output of `ublguard --stop-at never --format json`.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ublguard version and rule pack
+      placeholder: ublguard 0.1.0, rules sunat 2026.11.17
+    validations:
+      required: true

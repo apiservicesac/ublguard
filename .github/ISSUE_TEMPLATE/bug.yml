@@ -1,0 +1,18 @@
+name: Bug
+description: ublguard crashes, refuses a document or does something else wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command, what you expected and what you got, with the full error.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ublguard version and system
+      placeholder: ublguard 0.1.0 on Linux x86_64
+    validations:
+      required: true
