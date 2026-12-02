@@ -1,0 +1,3 @@
+min-ident-chars-threshold = 3
+allowed-idents-below-min-chars = ["new"]
+doc-valid-idents = ["DataPower", "XPath", "EXSLT", "XSLT", "SUNAT", "UBL", "..", "sxd-xpath"]
